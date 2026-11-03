@@ -1,6 +1,6 @@
 {
 	"Name": "Ascension League",
-	"Version": 1792558362,
+	"Version": 1793676262,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -2107,7 +2107,8 @@
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
 				497,
-				498
+				498,
+				493
 			],
 			"ItemWhitelist": [
 				6,
