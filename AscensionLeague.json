@@ -1,6 +1,6 @@
 {
 	"Name": "Ascension League",
-	"Version": 1793676262,
+	"Version": 1796415498,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -16,6 +16,7 @@
 				"52",
 				"7",
 				"258",
+				"324",
 				"13",
 				"16",
 				"17",
@@ -73,6 +74,7 @@
 				"98",
 				"99",
 				"100",
+				"325",
 				"275",
 				"110",
 				"263",
@@ -88,6 +90,7 @@
 				"287",
 				"119",
 				"122",
+				"326",
 				"124",
 				"304",
 				"254",
@@ -113,6 +116,7 @@
 				"155",
 				"163",
 				"165",
+				"321",
 				"167",
 				"168",
 				"282",
@@ -133,7 +137,9 @@
 				"265",
 				"187",
 				"188",
+				"322",
 				"256",
+				"323",
 				"195",
 				"196",
 				"197",
@@ -3454,6 +3460,57 @@
 		},
 		{
 			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
 			"KillerNotes": "",
 			"IsDisabled": true,
 			"Map": [
